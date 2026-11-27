@@ -177,7 +177,7 @@ export default function ContactForm() {
                     <option>비파트너 대학 학생비자</option>
                     <option>아동 학생비자</option>
                     <option>방문교수 비자 (Academic Visitor)</option>
-                    <option>단기취업 비자 (GAE)</option>
+                    <option>GAE 방문연구 비자</option>
                     <option>동반 가족 비자</option>
                     <option>가디언 비자 (Parent of a Child Student)</option>
                     <option>아직 잘 모르겠음</option>

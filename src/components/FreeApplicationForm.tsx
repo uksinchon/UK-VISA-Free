@@ -232,7 +232,7 @@ export default function FreeApplicationForm() {
             학생비자 외 다른 영국비자도 필요하신가요?
           </p>
           <p className="text-xs text-gray-400 mb-3">
-            비파트너 대학 학생비자 · 방문교수 · 단기취업(GAE) 비자
+            비파트너 대학 학생비자 · 방문교수 · GAE 방문연구 비자
           </p>
           <a
             href="/visa-services"

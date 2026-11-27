@@ -38,7 +38,7 @@
 /visa-services             유료 비자 허브 (3개 카드)
 /visa/non-partner          비파트너 대학 학생비자 (₩165,000~)
 /visa/academic             방문교수 비자 Academic Visitor (₩550,000~)
-/visa/gae                  GAE 단기취업 비자 (₩440,000~)
+/visa/gae                  GAE 정부승인 교류(방문연구) 비자 (₩440,000~)
 /privacy                   개인정보 처리방침
 /sitemap.xml /robots.txt   자동 생성
 ```

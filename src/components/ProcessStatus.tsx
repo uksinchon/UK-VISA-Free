@@ -9,7 +9,7 @@ const statusItems = [
   {
     date: "2026.05.14",
     name: "이○○",
-    type: "단기취업 GAE",
+    type: "GAE 방문연구",
     status: "심사 중",
     color: "text-yellow-600 bg-yellow-50",
   },

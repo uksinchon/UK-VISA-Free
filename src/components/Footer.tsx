@@ -66,7 +66,7 @@ export default function Footer() {
                 방문교수 비자
               </a>
               <a href="/visa/gae" className="block hover:text-accent transition-colors">
-                GAE 단기취업
+                GAE 방문연구
               </a>
             </div>
           </div>

@@ -28,6 +28,15 @@ export function generateMetadata({
       description: visa.tagline,
       url: `/visa/${visa.slug}`,
       type: "article",
+      siteName: "영국학생비자 지원센터",
+      images: [{ url: "/og-image.png", width: 1200, height: 630 }],
+    },
+    // 레이아웃 기본값("100% 무료 지원")이 유료 비자 페이지에 상속되지 않도록 덮어씀
+    twitter: {
+      card: "summary_large_image",
+      title: `${visa.title} | 영국학생비자 지원센터`,
+      description: `${visa.tagline} · 서비스 이용료 ${visa.price}`,
+      images: ["/og-image.png"],
     },
   };
 }
@@ -198,6 +207,52 @@ export default function VisaDetailPage({
             </div>
           </div>
         </section>
+
+        {/* 이런 분께 맞습니다 / 다른 비자를 권하는 경우 (선택적) */}
+        {visa.fitGuide && (
+          <section className="py-14 md:py-16 bg-white">
+            <div className="max-w-5xl mx-auto px-4 sm:px-6">
+              <div className="text-center mb-10">
+                <span className="text-accent font-heading font-semibold text-sm tracking-wider uppercase">
+                  Who It&apos;s For
+                </span>
+                <h2 className="text-2xl md:text-3xl font-bold mt-2 text-gray-900">
+                  나에게 맞는 비자인지 확인하세요
+                </h2>
+              </div>
+              <div
+                className={`grid gap-5 ${visa.fitGuide.other && visa.fitGuide.other.length > 0 ? "md:grid-cols-2" : ""}`}
+              >
+                <div className="bg-green-50/60 border border-green-200 rounded-2xl p-6 md:p-7">
+                  <h3 className="font-bold text-gray-900 mb-4">이런 분께 맞습니다</h3>
+                  <ul className="space-y-3 text-sm text-gray-700 leading-relaxed">
+                    {visa.fitGuide.good.map((g, i) => (
+                      <li key={i} className="flex gap-2">
+                        <span className="text-green-600 font-bold flex-shrink-0">✓</span>
+                        <span>{g}</span>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+                {visa.fitGuide.other && visa.fitGuide.other.length > 0 && (
+                  <div className="bg-gray-50 border border-gray-200 rounded-2xl p-6 md:p-7">
+                    <h3 className="font-bold text-gray-900 mb-4">
+                      이런 경우에는 다른 비자를 권합니다
+                    </h3>
+                    <ul className="space-y-3 text-sm text-gray-700 leading-relaxed">
+                      {visa.fitGuide.other.map((o, i) => (
+                        <li key={i} className="flex gap-2">
+                          <span className="text-gray-400 font-bold flex-shrink-0">→</span>
+                          <span>{o}</span>
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+                )}
+              </div>
+            </div>
+          </section>
+        )}
 
         {/* Check Point - 특별 강조 (선택적) */}
         {visa.checkPoint && (

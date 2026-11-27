@@ -13,7 +13,7 @@ const navItems = [
 const otherVisas = [
   { label: "비파트너 대학 학생비자", href: "/visa/non-partner" },
   { label: "방문교수 비자", href: "/visa/academic" },
-  { label: "GAE 단기취업", href: "/visa/gae" },
+  { label: "GAE 방문연구", href: "/visa/gae" },
 ];
 
 export default function Header() {

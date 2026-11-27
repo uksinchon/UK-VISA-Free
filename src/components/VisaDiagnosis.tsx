@@ -17,7 +17,7 @@ const questions = [
     title: "Q1. 영국에 가시는 목적이 무엇인가요?",
     options: [
       { label: "📚 유학 / 어학연수", value: "study" },
-      { label: "💼 단기 취업 (Government Authorised Exchange)", value: "gae" },
+      { label: "🔬 정부승인 교류·방문연구 (Government Authorised Exchange)", value: "gae" },
       { label: "🎓 방문 교수 / 학자", value: "academic" },
       { label: "👨‍👩‍👧 가족 동반 / 가디언", value: "family" },
     ],
@@ -80,11 +80,11 @@ function diagnose(a: Answers): {
       badge: "💎 PREMIUM",
     };
   }
-  // 단기취업 GAE
+  // GAE 정부승인 교류(방문연구)
   if (a.purpose === "gae") {
     return {
       tier: "premium",
-      visa: "Temporary Work - GAE Visa (단기취업)",
+      visa: "GAE Visa (정부승인 교류·방문연구)",
       desc: "Government Authorised Exchange 비자 신청은 신촌점의 유료 지원 서비스로 진행됩니다.",
       cta: "유료 지원 상담 신청",
       ctaHref: "#contact",

@@ -6,7 +6,7 @@ import type { Metadata } from "next";
 export const metadata: Metadata = {
   title: "유료 비자 지원 서비스 | 영국학생비자 지원센터",
   description:
-    "비파트너 대학 학생비자, 방문교수, GAE 단기취업 등 3종 영국비자 유료 지원 서비스. ₩165,000부터 시작.",
+    "비파트너 대학 학생비자, 방문교수, GAE 정부승인 교류(방문연구) 등 3종 영국비자 유료 지원 서비스. ₩165,000부터 시작.",
 };
 
 const visas = [
@@ -22,15 +22,15 @@ const visas = [
     slug: "academic",
     title: "방문교수 비자",
     en: "Academic Visitor Visa",
-    desc: "영국 대학·연구소를 방문하는 교수·연구원·학자를 위한 단기 방문 비자",
+    desc: "해외 대학 재직 교수·연구자가 영국 대학을 최대 12개월 방문할 때 받는 방문비자",
     price: "₩550,000~",
     tag: "NEW",
   },
   {
     slug: "gae",
-    title: "단기취업 비자 (GAE)",
+    title: "GAE 정부승인 교류(방문연구) 비자",
     en: "Government Authorised Exchange",
-    desc: "정부 인증 교환 프로그램 - 인턴십·리서치·트레이닝",
+    desc: "정부·공공기관 국외훈련 · 영국 대학 방문연구·공동연구 (최대 24개월)",
     price: "₩440,000~",
     tag: "HOT",
   },
