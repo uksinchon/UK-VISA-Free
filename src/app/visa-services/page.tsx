@@ -7,6 +7,16 @@ export const metadata: Metadata = {
   title: "유료 비자 지원 서비스 | 영국학생비자 지원센터",
   description:
     "비파트너 대학 학생비자, 방문교수, GAE 정부승인 교류(방문연구) 등 3종 영국비자 유료 지원 서비스. ₩165,000부터 시작.",
+  // 레이아웃의 대표 주소(메인)를 물려받으면 구글이 이 페이지를 메인과 같은 페이지로 보고 색인하지 않음
+  alternates: { canonical: "/visa-services" },
+  openGraph: {
+    title: "유료 비자 지원 서비스 | 영국학생비자 지원센터",
+    description:
+      "비파트너 대학 학생비자, 방문교수, GAE 정부승인 교류(방문연구) 3종 영국비자 신청 지원. ₩165,000부터.",
+    url: "/visa-services",
+    siteName: "영국학생비자 지원센터",
+    images: [{ url: "/og-image.png", width: 1200, height: 630 }],
+  },
 };
 
 const visas = [

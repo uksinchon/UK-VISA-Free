@@ -6,6 +6,7 @@ export const metadata: Metadata = {
   title: "개인정보 처리방침 | 영국학생비자 지원센터",
   description:
     "영국학생비자 지원센터(ukvisa.kr) 개인정보 처리방침. 영국유학센터 신촌점이 운영하는 영국 학생비자 무료 지원 서비스의 개인정보 보호 정책입니다.",
+  alternates: { canonical: "/privacy" },
 };
 
 const internalRetention: [string, string, string][] = [
