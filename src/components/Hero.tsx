@@ -40,7 +40,7 @@ export default function Hero() {
           도와드립니다.
         </p>
         <p className="text-sm text-accent-light font-semibold mb-2">
-          2006년부터 20년 · 40여 개 영국 대학 공식 파트너
+          2010년부터 16년 · 40여 개 영국 대학 공식 파트너
         </p>
         <p className="text-sm text-gray-400 mb-10">
           서비스 이용료 0원 · 비자부터 출국까지 원스톱

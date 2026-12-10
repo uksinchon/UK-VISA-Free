@@ -18,7 +18,7 @@ export default function Footer() {
               영국학생비자 지원센터
               <br />
               <span className="text-xs text-gray-500">
-                Serviced by 영국유학센터 신촌점
+                Serviced by 영국유학센터 신촌점 (UK Edu Centre Sinchon Office)
               </span>
             </p>
             <p className="text-xs text-gray-500 mt-3 leading-relaxed">
@@ -26,7 +26,7 @@ export default function Footer() {
               <br />
               British Council 인증 교육 에이전트
               <br />
-              2006년부터 20년 · 40여 개 대학 공식 파트너
+              2010년부터 16년 · 40여 개 대학 공식 파트너
             </p>
           </div>
 
@@ -126,7 +126,7 @@ export default function Footer() {
         <div className="border-t border-white/10 mt-6 pt-6 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-gray-500">
           <a href="/privacy" className="hover:text-accent transition-colors">개인정보 처리방침</a>
           <span className="text-center sm:text-right">
-            &copy; 2026 영국학생비자 지원센터 Serviced by 영국유학센터 신촌점.
+            &copy; 2026 영국학생비자 지원센터 Serviced by 영국유학센터 신촌점 (UK Edu Centre Sinchon Office).
             <br className="sm:hidden" />
             All rights reserved.
           </span>

@@ -40,7 +40,7 @@ export default function DIYRisk() {
             신청해도 괜찮으실까요?
           </h2>
           <p className="text-gray-500 mt-3 text-sm md:text-base">
-            지난 20년간 저희가 직접 도움을 드렸던 사례입니다.
+            지난 16년간 저희가 직접 도움을 드렸던 사례입니다.
             <br className="hidden md:block" />
             아래 어느 하나라도 해당된다면, 혼자서 준비하시기 보다 전문가의 도움을 받으시는 것이 안전합니다.
           </p>

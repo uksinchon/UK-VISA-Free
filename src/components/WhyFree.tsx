@@ -54,7 +54,7 @@ export default function WhyFree() {
                 <li className="flex items-start gap-2.5">
                   <span className="text-accent flex-shrink-0 mt-0.5">✓</span>
                   <span className="text-sm md:text-base">
-                    <strong>20년 전문성</strong> · British Council 공인 카운슬러 1:1 서포트
+                    <strong>16년 전문성</strong> · British Council 공인 카운슬러 1:1 서포트
                   </span>
                 </li>
                 <li className="flex items-start gap-2.5">

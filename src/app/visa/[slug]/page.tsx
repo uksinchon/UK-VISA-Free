@@ -656,10 +656,10 @@ export default function VisaDetailPage({
               <span>S</span>
             </div>
             <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-3">
-              20년 노하우, 99% 이상의 합격률
+              16년 노하우, 99% 이상의 합격률
             </h2>
             <p className="text-gray-500 text-sm md:text-base max-w-xl mx-auto">
-              영국학생비자 지원센터는 2006년부터 1,000명+ 학생의 비자를 성공적으로
+              영국학생비자 지원센터는 2010년부터 1,000명+ 학생의 비자를 성공적으로
               발급받으실 수 있도록 도와왔습니다. {visa.title}도 안전하게 돕겠습니다.
             </p>
           </div>

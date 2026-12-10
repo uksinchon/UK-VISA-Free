@@ -17,7 +17,7 @@ export const metadata: Metadata = {
     template: "%s | 영국학생비자 지원센터",
   },
   description:
-    "영국 대학 합격 후 비자 신청, 프리세셔널 등록, 출국 준비까지 모든 과정을 무료로 도와드립니다. British Council 공인 에이전트, 영국유학센터 신촌점이 운영합니다. 2006년부터 20년, 40여 개 영국 대학 공식 파트너.",
+    "영국 대학 합격 후 비자 신청, 프리세셔널 등록, 출국 준비까지 모든 과정을 무료로 도와드립니다. British Council 공인 에이전트, 영국유학센터 신촌점이 운영합니다. 2010년부터 16년, 40여 개 영국 대학 공식 파트너.",
   keywords: [
     "영국학생비자",
     "영국학생비자 지원센터",
@@ -50,7 +50,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "영국학생비자 지원센터 | 영국학생비자 무료지원서비스",
     description:
-      "비자 신청부터 출국까지 100% 무료 지원. British Council 공인 에이전트, 2006년부터 20년 · 40여 개 영국 대학 공식 파트너.",
+      "비자 신청부터 출국까지 100% 무료 지원. British Council 공인 에이전트, 2010년부터 16년 · 40여 개 영국 대학 공식 파트너.",
     url: SITE_URL,
     siteName: "영국학생비자 지원센터",
     locale: "ko_KR",
@@ -68,7 +68,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "영국학생비자 지원센터 | 영국학생비자 무료지원서비스",
     description:
-      "비자 신청부터 출국까지 100% 무료 지원. 2006년부터 20년 노하우.",
+      "비자 신청부터 출국까지 100% 무료 지원. 2010년부터 16년 노하우.",
     images: ["/og-image.png"],
   },
   icons: {
@@ -111,8 +111,8 @@ const jsonLd = {
       url: SITE_URL,
       logo: `${SITE_URL}/logo.png`,
       description:
-        "영국 학생비자 무료 지원 전문, British Council 공인 에이전트. 2006년부터 20년, 40여 개 영국 대학 공식 파트너.",
-      foundingDate: "2006",
+        "영국 학생비자 무료 지원 전문, British Council 공인 에이전트. 2010년부터 16년, 40여 개 영국 대학 공식 파트너.",
+      foundingDate: "2010",
       sameAs: ["https://pf.kakao.com/_VNmTxd"],
       contactPoint: {
         "@type": "ContactPoint",

@@ -1,5 +1,5 @@
 const stats = [
-  { num: "20", suffix: "년+", label: "축적된 노하우", desc: "2006년부터 영국유학·비자 전문" },
+  { num: "16", suffix: "년+", label: "축적된 노하우", desc: "2010년부터 영국유학·비자 전문" },
   { num: "40", suffix: "+", label: "공식 파트너 대학", desc: "직접 채널로 신속한 처리" },
   { num: "1,000", suffix: "+", label: "학생비자 발급 지원", desc: "누적 지원 실적" },
   { num: "99", suffix: "%+", label: "비자 합격률", desc: "업계 최상위 수준" },
@@ -85,7 +85,7 @@ export default function TrustEvidence() {
         {/* Timeline */}
         <div className="bg-white rounded-2xl border border-gray-100 p-6 md:p-10 mb-14">
           <h3 className="text-center font-bold text-gray-900 text-lg md:text-xl mb-2">
-            20년 연혁
+            연혁
           </h3>
           <p className="text-center text-xs text-gray-400 mb-8">
             영국유학센터 신촌점의 주요 마일스톤
