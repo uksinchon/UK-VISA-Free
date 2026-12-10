@@ -123,6 +123,25 @@ export default function Footer() {
           </p>
         </div>
 
+        {/* 전자상거래법 사업자 정보 표시 */}
+        <div className="border-t border-white/10 mt-6 pt-6">
+          <p className="text-xs text-gray-500 leading-relaxed">
+            상호 영국유학센터 신촌점 · 대표 이정민 · 서울특별시 서대문구 신촌로 127, 신촌르메이르타운 3차 307호
+            <br />
+            전화 02-393-1030 · 이메일 info@ukvisa.kr · 사업자등록번호 110-16-49543 · 통신판매업신고 제2019-서울서대문-1141호 ·{" "}
+            <a
+              href="https://www.ftc.go.kr/bizCommPop.do?wrkr_no=1101649543"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="underline hover:text-accent transition-colors"
+            >
+              사업자정보 확인
+            </a>
+            <br />
+            호스팅 제공 GitHub, Inc.
+          </p>
+        </div>
+
         <div className="border-t border-white/10 mt-6 pt-6 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-gray-500">
           <a href="/privacy" className="hover:text-accent transition-colors">개인정보 처리방침</a>
           <span className="text-center sm:text-right">
