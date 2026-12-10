@@ -1,6 +1,6 @@
 const stats = [
   { num: "16", suffix: "년+", label: "축적된 노하우", desc: "2010년부터 영국유학·비자 전문" },
-  { num: "40", suffix: "+", label: "공식 파트너 대학", desc: "직접 채널로 신속한 처리" },
+  { num: "공식", suffix: "", label: "파트너 대학", desc: "Bristol·Leeds·Sheffield·Queen Mary University of London 등" },
   { num: "1,000", suffix: "+", label: "학생비자 발급 지원", desc: "누적 지원 실적" },
   { num: "99", suffix: "%+", label: "비자 합격률", desc: "업계 최상위 수준" },
 ];
@@ -12,7 +12,7 @@ const timeline = [
   { year: "2011", event: "주한영국문화원 영국전문유학원 자격시험 1위 (신촌점)" },
   { year: "2012", event: "영국 주요 대학 공식 파트너십 확장" },
   { year: "2025", event: "누적 학생비자 발급 지원 1,000건 돌파" },
-  { year: "2026", event: "공식 파트너 40여 개 대학 운영 중" },
+  { year: "2026", event: "영국 주요 대학 공식 파트너십 운영 중" },
 ];
 
 const featuredPartners = [
@@ -118,7 +118,7 @@ export default function TrustEvidence() {
             대표 파트너 대학
           </h3>
           <p className="text-center text-xs text-gray-400 mb-8">
-            아래는 일부 — 전체 40여 개 대학 공식 파트너십 보유
+            아래는 일부 — 영국 주요 대학과 공식 파트너십 보유
           </p>
           <div className="grid grid-cols-2 sm:grid-cols-3 gap-3">
             {featuredPartners.map((name, i) => (

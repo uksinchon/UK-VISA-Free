@@ -26,7 +26,7 @@ export default function Footer() {
               <br />
               British Council 인증 교육 에이전트
               <br />
-              2010년부터 16년 · 40여 개 대학 공식 파트너
+              2010년부터 16년 · 영국 주요 대학 공식 파트너
             </p>
           </div>
 
