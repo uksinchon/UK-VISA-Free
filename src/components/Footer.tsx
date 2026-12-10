@@ -137,8 +137,6 @@ export default function Footer() {
             >
               사업자정보 확인
             </a>
-            <br />
-            호스팅 제공 GitHub, Inc.
           </p>
         </div>
 
