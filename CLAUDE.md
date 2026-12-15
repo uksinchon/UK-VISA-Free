@@ -55,7 +55,7 @@
 
 | 변수명 | 목적 |
 |--------|------|
-| `NEXT_PUBLIC_GA_MEASUREMENT_ID` | Google Analytics 4 측정 ID (`G-XXXXXXXXXX`) |
+| `NEXT_PUBLIC_GA_MEASUREMENT_ID` | (선택) GA4 측정 ID. 비워 두면 코드 기본값 `G-T47D756K8M` 사용 (`src/components/GoogleAnalytics.tsx`) |
 | `NEXT_PUBLIC_GOOGLE_VERIFICATION` | 구글 서치콘솔 사이트 인증 |
 | `NEXT_PUBLIC_NAVER_VERIFICATION` | 네이버 웹마스터 사이트 인증 |
 | `NEXT_PUBLIC_NOINDEX` | `true` 설정 시 robots noindex 적용 (스테이징·미리보기 환경용) |

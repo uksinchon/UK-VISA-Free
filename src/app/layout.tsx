@@ -1,11 +1,10 @@
 import type { Metadata } from "next";
-import Script from "next/script";
 import NaverWcs from "@/components/NaverWcs";
+import GoogleAnalytics from "@/components/GoogleAnalytics";
 import "./globals.css";
 
 // ⚙️ 설정값 — 실제 ID로 교체해 주세요
 const SITE_URL = "https://ukvisa.kr"; // 운영 도메인 (Netlify 미리보기는 별도)
-const GA_MEASUREMENT_ID = process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID || ""; // GA4 측정 ID (G-XXXXXXXXXX)
 const NAVER_VERIFICATION = process.env.NEXT_PUBLIC_NAVER_VERIFICATION || ""; // 네이버 웹마스터도구 인증
 const GOOGLE_VERIFICATION = process.env.NEXT_PUBLIC_GOOGLE_VERIFICATION || ""; // 구글 서치콘솔 인증
 const NOINDEX = process.env.NEXT_PUBLIC_NOINDEX === "true"; // 미리보기·스테이징 환경에서 true 설정 (Netlify 등) → 검색엔진 색인 제외
@@ -194,25 +193,8 @@ export default function RootLayout({
         {/* NAVER 전환추적 공통 스크립트 (PV) */}
         <NaverWcs />
 
-        {/* Google Analytics 4 — NEXT_PUBLIC_GA_MEASUREMENT_ID 환경변수 설정 시 활성화 */}
-        {GA_MEASUREMENT_ID && (
-          <>
-            <Script
-              src={`https://www.googletagmanager.com/gtag/js?id=${GA_MEASUREMENT_ID}`}
-              strategy="afterInteractive"
-            />
-            <Script id="ga4-init" strategy="afterInteractive">
-              {`
-                window.dataLayer = window.dataLayer || [];
-                function gtag(){dataLayer.push(arguments);}
-                gtag('js', new Date());
-                gtag('config', '${GA_MEASUREMENT_ID}', {
-                  page_path: window.location.pathname,
-                });
-              `}
-            </Script>
-          </>
-        )}
+        {/* Google Analytics 4 (방문 분석) */}
+        <GoogleAnalytics />
       </body>
     </html>
   );

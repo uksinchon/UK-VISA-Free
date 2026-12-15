@@ -3,6 +3,7 @@
 import { useState } from "react";
 import EmailChooser from "@/components/EmailChooser";
 import { sendNaverLead } from "@/components/NaverWcs";
+import { sendGaLead } from "@/components/GoogleAnalytics";
 
 const FORMSPREE_ENDPOINT = "https://formspree.io/f/xqaqagrk";
 
@@ -34,6 +35,7 @@ export default function VisaContactForm({ visa }: Props) {
       });
       if (response.ok) {
         sendNaverLead(); // NAVER 신청완료(lead) 전환 전송
+        sendGaLead("visa_paid"); // GA 신청완료 기록 (입력 내용은 보내지 않음)
         setSubmitted(true);
       } else {
         const data = await response.json().catch(() => ({}));

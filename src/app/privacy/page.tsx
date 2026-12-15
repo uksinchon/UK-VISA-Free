@@ -409,6 +409,26 @@ export default function PrivacyPage() {
             <li>쿠키 저장을 거부할 경우 맞춤형 서비스 이용에 어려움이 발생할 수 있습니다.</li>
           </ul>
 
+          <h3 className="font-bold text-gray-900 mt-6 mb-2 text-base">
+            방문 기록 분석 (Google 애널리틱스)
+          </h3>
+          <ul className="list-disc pl-6 text-sm space-y-1.5">
+            <li>
+              회사는 사이트 이용 현황(방문한 페이지, 유입 경로, 기기·브라우저 종류,
+              대략적인 지역, 버튼 클릭 등)을 통계로 파악하기 위해 Google LLC의
+              &lsquo;Google 애널리틱스&rsquo;를 사용합니다.
+            </li>
+            <li>
+              신청서에 입력하신 이름·연락처 등 개인을 직접 알아볼 수 있는 정보는
+              Google 애널리틱스로 전송하지 않으며, 수집된 정보는 개인을 식별하지 않는
+              통계 형태로만 확인합니다.
+            </li>
+            <li>
+              이용자는 브라우저의 쿠키 차단 기능 또는 Google이 제공하는 차단 도구
+              (tools.google.com/dlpage/gaoptout)를 이용해 수집을 거부할 수 있습니다.
+            </li>
+          </ul>
+
           {/* 10 */}
           <SectionHeading n={10}>개인정보 보호책임자</SectionHeading>
           <p className="text-sm mb-3">
@@ -442,7 +462,7 @@ export default function PrivacyPage() {
           <SectionHeading n={11}>개인정보 처리방침 변경</SectionHeading>
           <p className="text-sm">
             이 개인정보 처리방침은{" "}
-            <strong>2026년 11월 10일</strong>부터 적용됩니다. (이전 방침: 2026년 5월 18일 시행)
+            <strong>2026년 12월 15일</strong>부터 적용됩니다. (이전 방침: 2026년 11월 10일 시행)
           </p>
           <p className="text-sm mt-2 text-gray-600">
             본 방침의 내용 추가, 삭제 및 수정이 있을 시에는 변경 사항의 시행 7일
